@@ -1,7 +1,8 @@
 <h1 align="center">Olá, pode me chamar de PH</h1>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaW0wenhsNmVyZWNjOGpoNGFnZTZ6ZzcwbGp2YTBqMjV6ZTVlbDRxcSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/l0NwGpoOVLTAyUJSo/giphy.gif" alt="Banner animado" width="100%">
+  <img <img width="2048" height="1365" alt="image" src="https://github.com/user-attachments/assets/ea787170-d4be-4cc1-bca8-3bea4486741c" />
+" width="100%">
 </p>
 
 <p align="center">
