@@ -1,7 +1,7 @@
 <h1 align="center">Olá, pode me chamar de PH</h1>
 
 <p align="center">
-  <img <img width="2000" height="1365" alt="image" src="https://github.com/user-attachments/assets/ea787170-d4be-4cc1-bca8-3bea4486741c" />
+  <img <img width="1500" height="1365" alt="image" src="https://github.com/user-attachments/assets/ea787170-d4be-4cc1-bca8-3bea4486741c" />
 
 </p>
 
