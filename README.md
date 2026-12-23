@@ -1,7 +1,7 @@
 # Olá, pode me chamar de PH
 
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaW0wenhsNmVyZWNjOGpoNGFnZTZ6ZzcwbGp2YTBqMjV6ZTVlbDRxcSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/ZCF6ljlhmBhggdu9j6/giphy.gif" width="100%">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaW0wenhsNmVyZWNjOGpoNGFnZTZ6ZzcwbGp2YTBqMjV6ZTVlbDRxcSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/l0NwGpoOVLTAyUJSo/giphy.gif" width="100%">
 </p>
 
 # Seja bem-vindo ao meu perfil. Estou aprendendo programação e guardo aqui os meus projetos e estudos.
